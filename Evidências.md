@@ -42,20 +42,22 @@
 - **Resultado obtido**: Saldo insuficiente ✅
 
 ## Cenário 8 - Imprimir bilhete com saldo
-![image](https://github.com/amigodrakea/Lab3_CORRECAO_TICKET_MACHINE/blob/master/doc/evidencia_aumento_valor_ticket)
-![image](https://github.com/amigodrakea/Lab3_CORRECAO_TICKET_MACHINE/blob/master/doc/evidencia_aumento_valor_ticket_20)
+![image](https://github.com/amigodrakea/Lab3_CORRECAO_TICKET_MACHINE/blob/master/doc/evidencia_aumento_valor_ticket.png)
+![image](https://github.com/amigodrakea/Lab3_CORRECAO_TICKET_MACHINE/blob/master/doc/evidencia_aumento_valor_ticket_20.png)
+![image](https://github.com/amigodrakea/Lab3_CORRECAO_TICKET_MACHINE/blob/master/doc/impressao_bilhete.png)
 
 
 - **Resultado esperado**: Impressão do bilhete e saldo disponível debitado
 - **Resultado obtido**: Foi feita a impressão do saldo e não do valor do bilhete ❌
   - Saldo não foi debitado ❌
+  - Valor do bilhete aumentando ❌
 
 ## Cenário 9 - Solicitação de troco sem saldo
-![image](https://github.com/amigodrakea/Lab3_CORRECAO_TICKET_MACHINE/blob/master/doc/evidencia_erro_sol_troco_sem_saldo)
+![image](https://github.com/amigodrakea/Lab3_CORRECAO_TICKET_MACHINE/blob/master/doc/evidencia_erro_sol_troco_sem_saldo.png)
 - **Resultado esperado**: "Sem troco disponível"
 - **Resultado obtido**: Erro ❌
 
 ## Cenário 10 - Solicitação de troco com saldo
-![image](https://github.com/amigodrakea/Lab3_CORRECAO_TICKET_MACHINE/blob/master/doc/evidencia_erro_sol_troco_com_saldo)
+![image](https://github.com/amigodrakea/Lab3_CORRECAO_TICKET_MACHINE/blob/master/doc/evidencia_erro_sol_troco_com_saldo.png)
 - **Resultado esperado**: Devolução do troco
 - **Resultado obtido**: Erro ❌
